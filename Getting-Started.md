@@ -57,7 +57,7 @@ Now if you save the file and run the program again you should see a terminal out
     <img src="https://user-images.githubusercontent.com/75096339/188284082-4ae76d4e-e7dc-431b-8151-602b67797d5a.png" alt="script_running" />
 </p>
 
-### Note: You need to click on your desktop or minimize the terminal and wait a couple of seconds so xwinwrap and mpv can load.
+**Note: You need to click on your desktop or minimize the terminal and wait a couple of seconds so xwinwrap and mpv can load.**
 
 That means the program is running and your wallpaper is showing on your desktop. The script was designed to pause when the desktop is not in focus which means that if you focus on your terminal (or any app) the wallpaper will stop. In the future you will be able to specify a command flag or check an option in the config file so the wallpaper doesn't stop but for now you need to live with it.
 
