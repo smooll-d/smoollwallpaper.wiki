@@ -1,4 +1,3 @@
-# Getting Started
 This guide showcases how to get started using SmoollWallpaper (swall).
 
 ***
@@ -62,6 +61,8 @@ Now if you save the file and run the program again you should see a terminal out
 That means the program is running and your wallpaper is showing on your desktop. The script was designed to pause when the desktop is not in focus which means that if you focus on your terminal (or any app) the wallpaper will stop. In the future you will be able to specify a command flag or check an option in the config file so the wallpaper doesn't stop but for now you need to live with it.
 
 And that's it! The wallpaper is running! (unless there were some errors that showed up on the way. Please make an issue so we can help you in fixing the problems)
+
+***
 
 ## Stopping the script
 
