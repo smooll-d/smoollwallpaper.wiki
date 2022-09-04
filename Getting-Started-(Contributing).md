@@ -1,4 +1,4 @@
-This guide showcases how to setup your environment to be able to contribute some code to SmoollWallpaper (swall).
+This guide showcases how to contribute some code to SmoollWallpaper (swall).
 
 ***
 
