@@ -28,19 +28,19 @@ Click on the latest release and download the `SmoollWallpaper.zip` archive.
 
 ![archive](https://user-images.githubusercontent.com/75096339/188283070-7811c048-0246-470a-9358-5a7a16c3a425.png)
 
-Next unzip the archive and (using the terminal) go into the SmoollWallpaper directory. There will be a lot of confusing file names but the only one you're looking for is the `swall.py` file.
+Next unzip the archive and (using the terminal) go into the SmoollWallpaper directory. There will be a lot of confusing file names but the only one you're looking for is the `swall_video.py` file.
 
 You can run it by typing in the terminal either this:
 
 ```
-$ chmod +x ./swall.py
-$ ./swall.py
+$ chmod +x ./swall_video.py
+$ ./swall_video.py
 ```
 
 or:
 
 ```
-$ python ./swall.py
+$ python ./swall_video.py
 ```
 
 Either way you do it, it will probably work (if you have all the dependencies). After running the script, you will see a message that looks similar to this:
