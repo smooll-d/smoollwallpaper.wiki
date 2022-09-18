@@ -49,7 +49,7 @@ Either way you do it, it will probably work (if you have all the dependencies). 
     <img src="https://user-images.githubusercontent.com/75096339/188284033-a134c74c-c01b-4aa4-b770-42e82a50b7a8.png" alt="path_message" />
 </p>
 
-That means the program is working as expected. But we need to do some more configuration to be able to animate our wallpaper. If you look at the message again, you will see a path to a file in your `.config` folder. That's the swall configuration file in which you will specify the path to your wallpaper file (and other not as important settings). So open this file in your favorite text editor and edit the `Path` option to point it to your wallpaper file (video only. I know it's weird but normal wallpapers will be available in the future).
+That means the program is working as expected. But we need to do some more configuration to be able to animate our wallpaper. If you look at the message again, you will see a path to a file in your `.config` folder. That's the swall configuration file in which you will specify the path to your wallpaper file (and other not as important settings). So open this file in your favorite text editor and edit the `path-vid` option to point it to your wallpaper.
 
 Now if you save the file and run the program again you should see a terminal output similar to this:
 
@@ -59,7 +59,7 @@ Now if you save the file and run the program again you should see a terminal out
 
 **Note: You need to click on your desktop or minimize the terminal and wait a couple of seconds so xwinwrap and mpv can load.**
 
-That means the program is running and your wallpaper is showing on your desktop. The script was designed to pause when the desktop is not in focus which means that if you focus on your terminal (or any app) the wallpaper will stop. In the future you will be able to specify a command flag or check an option in the config file so the wallpaper doesn't stop but for now you need to live with it.
+That means the program is running and your wallpaper is showing on your desktop.
 
 And that's it! The wallpaper is running! (unless there were some errors that showed up on the way. Please make an issue so we can help you in fixing the problems)
 
