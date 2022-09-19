@@ -1,3 +1,5 @@
+**NOTE: KDE doesn't work at the moment. Please be patient and wait for a functioning wallpaper**
+
 This guide showcases how to get started using SmoollWallpaper (swall).
 
 ***
@@ -5,7 +7,7 @@ This guide showcases how to get started using SmoollWallpaper (swall).
 ## Dependencies
 Before we get started, we need to make sure that swall won't break on our first start. Below you will find a list of all the things you need to do before downloading swall.
 
-- First of all you need to have Linux (obviously).
+- First of all you need to have Linux (obviously). Either GNOME, LXDE or LXQt
 - This script only runs on Desktop Environments and Window Managers that have **X11** support. **NO WAYLAND!** Don't worry most DEs and WMs have X11. You're probably running it right now.
 <!--- - `feh` or `nitrogen` if you're using a Window Manager (WM) --->
 - Python. It should be preinstalled on your system. **Python >=3.6 required!**
