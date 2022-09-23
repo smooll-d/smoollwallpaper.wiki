@@ -12,7 +12,6 @@ Before we get started, we need to make sure that swall won't break on our first 
 - mpv
 - colorama. ```$ pip3 install colorama```
 - xorg-xprop
-- dbus-python
 - A way to unzip an archive.
 - Knowledge of the terminal. (sorry if you don't like using or don't want to use the terminal. A graphical interface will come in the future)
 
